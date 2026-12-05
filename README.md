@@ -2,7 +2,7 @@
 1. On github.com (account mm0718-srmist): New repository, name `wedding`, Public.
 2. "uploading an existing file": drag in index.html and the photos folder, then Commit.
 3. Settings > Pages > Source: Deploy from a branch > main, / (root) > Save.
-4. Wait a few minutes: https://mm0718-srmist.github.io/wedding/
+4. Wait a few minutes: [https://mm0718-srmist.github.io/wedding/](https://keerthikamohan0926.github.io/wedding/)
 
 # Photos
 Name them 1.jpg and 2.jpg (lowercase), portrait, about 900 x 1200, under 200 KB each, inside `photos/`.
